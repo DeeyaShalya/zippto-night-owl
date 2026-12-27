@@ -4,7 +4,7 @@
 
 | Deliverable | Link |
 |---|---|
-| Live dashboard | [(https://zippto-night-owl-analysis-dashboard.streamlit.app/)] |
+| Live dashboard | https://zippto-night-owl-analysis-dashboard.streamlit.app/ |
 | Report | [report/report.pdf](report/report.pdf) |
 | CFO memo (1 page) | [report/cfo_memo.pdf](report/cfo_memo.pdf) |
 | 12 answers with queries | [report/answers.md](report/answers.md) |
